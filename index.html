@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SVE Vereins-App ist umgezogen</title>
+<meta http-equiv="refresh" content="5; url=https://sve-teamapp.web.app/">
+<style>
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#f8fafc;color:#0f172a;display:flex;min-height:100vh;align-items:center;justify-content:center;padding:24px;box-sizing:border-box}
+  .card{background:#fff;border-radius:14px;box-shadow:0 1px 3px rgba(0,0,0,.08);padding:28px;max-width:420px;text-align:center}
+  h1{font-size:1.3rem;margin:0 0 12px}
+  p{line-height:1.5;margin:0 0 16px}
+  a.btn{display:inline-block;background:#dc2626;color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:10px}
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>Die SVE Vereins-App ist umgezogen</h1>
+  <p>Neue Adresse: <b>sve-teamapp.web.app</b><br>Bitte dort einmal anmelden, das Team-Passwort eingeben und die App neu zum Home-Bildschirm hinzufügen. Das alte Symbol kann danach gelöscht werden.</p>
+  <a class="btn" href="https://sve-teamapp.web.app/">Zur neuen App</a>
+</div>
+<script>
+  if('serviceWorker' in navigator){navigator.serviceWorker.getRegistrations().then(r=>r.forEach(x=>x.unregister()));}
+  if(window.caches){caches.keys().then(k=>k.forEach(x=>caches.delete(x)));}
+</script>
+</body>
+</html>
